@@ -1,4 +1,4 @@
-_To Note! - It's a draft page and the structure is not yet finalized._
+_To Note! - It's a draft page and the current structure is suggested and not finalized_
 
 ***
 
