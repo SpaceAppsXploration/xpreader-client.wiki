@@ -1,5 +1,7 @@
 _To Note! - It's a draft page and the current structure is suggested and not finalized_
 
+_ADDITION:_ xpreader (code-name, real name will be probably different) is a client application to fully realize the possbility of [Articles API](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Articles-API). 
+
 ***
 
 ## Functional Requirements
@@ -15,6 +17,8 @@ Initial requirements are:
 *  let the user search for keywords (we can implement an endpoint, or a url parameter for that: &keyword=...) in all the articles
 *  let the user to order by date (using another endopint or parameter as above)
 
+_ADDITION:_ enhancement of application's features will go along with features implementations in the Articles API.
+
 ## UI Requirements
 
   _UIR for short reference
@@ -29,7 +33,7 @@ Initial requirements are:
 ## Non-functional Requirements
 _NFR for further short reference
   Performance, security, availability , integration, error handling.._
-  * xreader-client should use js framework (Backbone or Angular ?) 
+  * xreader-client uses BackBone JS library as a basic structure
 
 ## User Scenarios / Use Cases
 _List of detailed user scenarios_
