@@ -28,7 +28,8 @@ Initial requirements are:
 
 ## Non-functional Requirements
 _NFR for further short reference
-  Performance, security, availability , error handling.._
+  Performance, security, availability , integration, error handling.._
+  * xreader-client should use js framework (Backbone or Angular ?) 
 
 ## User Scenarios / Use Cases
 _List of detailed user scenarios_
