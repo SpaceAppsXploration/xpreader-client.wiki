@@ -1,28 +1,25 @@
-To Note! - It's a draft page and the structure is not yet finalized. 
+_To Note! - It's a draft page and the structure is not yet finalized._
 
 ***
 
 ## Functional Requirements
-/** 
- FR for short reference.
- Let's list  xreader-client required functions  here
-*/
+
+ _FR for short reference.
+ Let's list  xreader-client required functions  here_
+
 
 
 ## UI Requirements
-/**
-  UIR for short reference
-  User interface requirements (e.g., required screen formats, layouts, menu structures, error and other messages, or function keys..).
-*/
+
+  _UIR for short reference
+  User interface requirements (e.g., required screen formats, layouts, menu structures, error and other messages, or function keys..)._
+
 
 ## Usability Requirements
-/**
-  UR for short reference
-  Any specific usability requirements, like - system should be easy to learn, system documentation and help should present.. 
-*/
+
+ _UR for short reference
+  Any specific usability requirements, like - system should be easy to learn, system documentation and help should present.._
 
 ## Non-functional Requirements
-/**
-  NFR for further short reference
-  Performance, security, availability , error handling... 
-*/
+_NFR for further short reference
+  Performance, security, availability , error handling.._
