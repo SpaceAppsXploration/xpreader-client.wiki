@@ -7,7 +7,9 @@ _To Note! - It's a draft page and the current structure is suggested and not fin
  _FR for short reference.
  Let's list  xreader-client required functions  here_
 
-*  show 25 articles per page, with their keywords. 
+Initial requirements are:
+
+*  should show 25 articles per page, with their keywords. 
 *  let the user click on an article to navigate to the url
 *  let the user search words in titles and abstracts in the page
 *  let the user search for keywords (we can implement an endpoint, or a url parameter for that: &keyword=...) in all the articles
@@ -27,3 +29,6 @@ _To Note! - It's a draft page and the current structure is suggested and not fin
 ## Non-functional Requirements
 _NFR for further short reference
   Performance, security, availability , error handling.._
+
+## User Scenarios / Use Cases
+_List of detailed user scenarios_
