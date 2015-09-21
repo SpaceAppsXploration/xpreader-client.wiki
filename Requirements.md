@@ -1,6 +1,6 @@
 _To Note! - It's a draft page and the current structure is suggested and not finalized_
 
-_ADDITION:_ xpreader (code-name, real name will be probably different) is a client application to fully realize the possbility of [Articles API](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Articles-API). 
+_ADDITION:_ **xpreader** (code-name, real name will be probably different) is a client application to fully realize the possbility of [Articles API](https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Articles-API). 
 
 ***
 
