@@ -1,6 +1,6 @@
 Welcome to the xpreader-client wiki!
 
-project's STARTER TOOLKIT updated: :simple_smile:
+project's STARTER TOOLKIT updated:
 *  the API we are going to use: https://github.com/SpaceAppsXploration/rdfendpoints/wiki/Articles-API
 * the repo: https://github.com/SpaceAppsXploration/xpreader-client/issues
 * discussion about the API design: https://github.com/SpaceAppsXploration/rdfendpoints/issues/31
