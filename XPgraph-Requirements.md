@@ -38,5 +38,5 @@ _Menus_
 ## User Scenarios / Use Cases (US)
 #### List of detailed user scenarios
 
-1. User select a node (article or keyword or entity) to start from.
+1. User select a node (article or keyword or entity) to start from exploring "by-nose".
 
