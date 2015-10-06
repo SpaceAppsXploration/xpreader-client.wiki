@@ -11,7 +11,7 @@ __Version 0.1__
 _Initial requirements are:_
 
 
-__ Version 0.2__
+__Version 0.2__
 
 
 __Notes__ 
