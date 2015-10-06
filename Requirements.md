@@ -17,15 +17,16 @@ _Initial requirements are:_
 
 *  should show 25 articles per page, with their keywords. 
 *  let the user click on an article to navigate to the url
-*  let the user search for keywords (we can implement an endpoint, or a url parameter for that: &keyword=...) in all the articles
-*  let the user to order by date (using another endopint or parameter as above)
+*  let the user search for keywords in all the articles (endpoint `/articles/v04/keywords?keyword=`)
+*  let the user to order by date
 
 __ Version 0.2__
 * free search: let the user search words in titles and abstracts in the page
 
-_ADDITION:_ enhancement of application's features will go along with features implementations in the Articles API.
+__Notes__ 
+* enhancement of application's features will go along with features implementations in the Articles API.
 
-## UI Requirements (FR)
+## UI Requirements (UR)
 #### User interface requirements (e.g., required screen formats, layouts, menu structures, error and other messages, or function keys..)
 
 _Layout_
