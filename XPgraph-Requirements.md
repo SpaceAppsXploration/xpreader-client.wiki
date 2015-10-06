@@ -9,7 +9,7 @@ __Version 0.1__
 
 
 _Initial requirements are:_
-
+* "by-nose" exploration: possibility to navigate the graph. The user visits nodes one-by-one. Each "step" displays: the actual node, its properties, its first-level neighbours, the properties of its first-level neighbours.
 
 __Version 0.2__
 
@@ -37,4 +37,6 @@ _Menus_
 
 ## User Scenarios / Use Cases (US)
 #### List of detailed user scenarios
+
+1. User select a node (article or keyword or entity) to start from.
 
