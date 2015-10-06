@@ -8,7 +8,7 @@ __An interactive exploration experience based on space-related news, articles an
 
 #### Objective:
 * Leverage semantic data represented in a graph structure to let people explore information
-* Based on Chronos' datastore (25K nodes with approximately 5 properties each, with an average of 1 outgoing property)
+* Based on Chronos' datastore (25K nodes with approximately 5 properties each, with an average of 1 outgoing property; major entities and their properties are taken from popular repositories).
 
 #### A simple graph:
 ![In computer science, a graph is an abstract data type that is meant to implement the undirected graph and directed graph concepts from mathematics.](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Directed.svg/188px-Directed.svg.png)
